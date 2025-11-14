@@ -1331,18 +1331,6 @@ main {
         border-top: 1px solid #d0d0d0;
     }
 
-    .project-item {
-        padding: 20px;
-    }
-
-    .project-breadcrumb {
-        font-size: 16px;
-    }
-
-    .project-name {
-        font-size: 22px;
-    }
-
     .arrow-link {
         font-size: 32px;
     }
